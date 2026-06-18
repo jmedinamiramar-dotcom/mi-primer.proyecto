@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Ejemplo de uso de la clase Math en JavaScript</title>
+</head>
+
+<body>
+
+    <h1>Operaciones con Math en JavaScript</h1>
+
+    <p id="resultado"></p>
+
+    <script>
+
+        // Calcular la raíz cuadrada de 16
+        const raizCuadrada = Math.sqrt(16);
+
+        // Calcular 5 elevado a la 3
+        const potencia = Math.pow(5, 3);
+
+        // Obtener un número aleatorio entre 1 y 100
+        const aleatorio = Math.floor(Math.random() * 100) + 1;
+
+        // Calcular el máximo y mínimo de un conjunto de números
+        const maximo = Math.max(10, 20, 30, 40, 50);
+        const minimo = Math.min(10, 20, 30, 40, 50);
+
+        // Mostrar resultados en la página
+        document.getElementById("resultado").innerHTML = `
+            Raíz cuadrada de 16: ${raizCuadrada} <br>
+            5 elevado a la 3: ${potencia} <br>
+            Número aleatorio entre 1 y 100: ${aleatorio} <br><br>
+
+            Máximo: ${maximo} <br>
+            Mínimo: ${minimo}
+        `;
+
+    </script>
+
+</body>
+
+</html>

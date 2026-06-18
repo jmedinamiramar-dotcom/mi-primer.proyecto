@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Ejemplo de uso de Array en JavaScript</title>
+</head>
+
+<body>
+
+    <h1>Carrito de Compras</h1>
+
+    <ul id="lista-productos"></ul>
+
+    <button onclick="agregarProducto()">
+        Agregar producto
+    </button>
+
+    <script>
+
+        // Crear un array con productos iniciales
+        let carrito = ["Laptop", "Mouse", "Teclado"];
+
+        // Función para mostrar los productos en la lista
+        function renderizarCarrito() {
+
+            const lista = document.getElementById("lista-productos");
+
+            // Limpiar lista antes de renderizar
+            lista.innerHTML = "";
+
+            carrito.forEach(function(producto, indice) {
+
+                const li = document.createElement("li");
+
+                li.textContent = producto;
+
+                lista.appendChild(li);
+
+            });
+
+        }
+
+        // Función para agregar un nuevo producto
+        // al array y actualizar la lista
+        function agregarProducto() {
+
+            const nuevoProducto = prompt(
+                "Ingrese el nombre del nuevo producto:"
+            );
+
+            if (nuevoProducto) {
+
+                carrito.push(nuevoProducto);
+
+                renderizarCarrito();
+
+            }
+
+        }
+
+        // Mostrar la lista inicial al cargar la página
+        renderizarCarrito();
+
+    </script>
+
+</body>
+
+</html>

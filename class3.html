@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Ejemplo de uso de la clase Date</title>
+</head>
+
+<body>
+
+    <h1>Fecha y hora actual con JavaScript</h1>
+
+    <p id="fechaCompleta"></p>
+    <p id="componentesFecha"></p>
+
+    <script>
+
+        // Crear un objeto Date con la fecha y hora actual
+        const ahora = new Date();
+
+        // Extraer componentes individuales
+        const dia = ahora.getDate();
+        const mes = ahora.getMonth() + 1; // Los meses van de 0 a 11
+        const año = ahora.getFullYear();
+
+        const hora = ahora.getHours();
+        const minutos = ahora.getMinutes();
+        const segundos = ahora.getSeconds();
+
+        // Mostrar la fecha completa
+        document.getElementById("fechaCompleta").textContent =
+            ahora.toString();
+
+        // Mostrar los componentes en formato personalizado
+        document.getElementById("componentesFecha").textContent =
+            `Fecha: ${dia}/${mes}/${año} - Hora: ${hora}:${minutos}:${segundos}`;
+
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Ejemplo básico de uso de String en JavaScript</title>
+</head>
+
+<body>
+
+    <h1>Manipulación de cadenas con String</h1>
+
+    <p id="textoOriginal"></p>
+    <p id="textoModificado"></p>
+
+    <button onclick="modificarTexto()">Modificar texto
+    </button>
+
+    <script>
+
+        const texto = " ¡Hola, Mundo de JavaScript! ";
+
+        // Mostrar texto original con espacios
+        document.getElementById("textoOriginal").textContent =
+            `Texto original: "${texto}"`;
+
+        function modificarTexto() {
+
+            // Eliminar espacios al inicio y final
+            let textoTrim = texto.trim();
+
+            // Convertir a mayúsculas
+            let textoMayus = textoTrim.toUpperCase();
+
+            // Reemplazar "MUNDO" por "USUARIO"
+            let textoFinal = textoMayus.replace("MUNDO", "USUARIO");
+
+            // Mostrar resultado
+            document.getElementById("textoModificado").textContent =
+                `Texto modificado: "${textoFinal}"`;
+
+        }
+
+    </script>
+
+</body>
+
+</html>
